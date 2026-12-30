@@ -1824,6 +1824,18 @@
         ]
       }
     },
+    "webshot": {
+      "sha": "fd8fe53b6c54ec0d7a0e1af4f9865142beab8b10",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "webshot",
+            "description": "http"
+          }
+        ]
+      }
+    },
     "wix": {
       "sha": "6c721786bfed05728d8a3eb487b9d35cea7de119",
       "version": "1.44.1",

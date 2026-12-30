@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "webshot",
+      "description": "Screenshot public web pages with webshot.site. Each capture runs in an isolated headless Chrome at desktop, tablet or mobile size and returns an inline preview, a link to the full JPG, PNG, WebP or PDF, and metadata. Free captures need no key.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tuxxin/mcp.git",
+        "sha": "fd8fe53b6c54ec0d7a0e1af4f9865142beab8b10",
+        "path": "plugins/webshot"
+      },
+      "homepage": "https://webshot.site",
+      "keywords": ["webshot", "webshot.site", "webshot screenshot"],
+      "domains": ["webshot.site"],
+      "author": {
+        "name": "Tuxxin LLC",
+        "url": "https://tuxxin.com"
+      }
     }
   ]
 }
