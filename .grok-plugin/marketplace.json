@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "issued-live",
+      "description": "Search certificate transparency logs and DNS history with issued.live: the certificates issued for a domain, the addresses it has resolved to, and what was logged in the last 30 minutes. Three tools work without a key; the other twelve need an issued.live API key.",
+      "category": "security",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tuxxin/mcp.git",
+        "sha": "fd8fe53b6c54ec0d7a0e1af4f9865142beab8b10",
+        "path": "plugins/issued-live"
+      },
+      "homepage": "https://issued.live",
+      "keywords": ["issued.live", "issued live", "issued.live certificate transparency"],
+      "domains": ["issued.live"],
+      "author": {
+        "name": "Tuxxin LLC",
+        "url": "https://tuxxin.com"
+      }
     }
   ]
 }

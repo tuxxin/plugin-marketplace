@@ -692,6 +692,18 @@
         ]
       }
     },
+    "issued-live": {
+      "sha": "fd8fe53b6c54ec0d7a0e1af4f9865142beab8b10",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "issued-live",
+            "description": "http"
+          }
+        ]
+      }
+    },
     "modern-web-guidance": {
       "sha": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
       "version": "1.0.5",
