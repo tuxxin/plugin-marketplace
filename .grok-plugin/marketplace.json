@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "worldip",
+      "description": "Look up the owner, ASN, location, CIDR and reverse DNS of any public IPv4 or IPv6 address with WorldIP.io, plus a daily count of the domains hosted on an IPv4 address. No key or sign-up.",
+      "category": "security",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tuxxin/mcp.git",
+        "sha": "fd8fe53b6c54ec0d7a0e1af4f9865142beab8b10",
+        "path": "plugins/worldip"
+      },
+      "homepage": "https://worldip.io",
+      "keywords": ["worldip", "worldip.io", "worldip ip lookup"],
+      "domains": ["worldip.io"],
+      "author": {
+        "name": "Tuxxin LLC",
+        "url": "https://tuxxin.com"
+      }
     }
   ]
 }
